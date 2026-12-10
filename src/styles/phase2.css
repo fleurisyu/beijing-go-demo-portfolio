@@ -1,0 +1,94 @@
+.phase2-map {
+  min-inline-size: 0;
+  color: var(--ink);
+}
+
+.phase2-map-header,
+.phase2-map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+}
+
+.phase2-map-header p,
+.phase2-map-caption p {
+  margin: 0;
+}
+
+.phase2-map-frame {
+  position: relative;
+  overflow: hidden;
+  min-inline-size: 0;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #dcebf3;
+}
+
+.phase2-map-canvas {
+  inline-size: 100%;
+  block-size: clamp(17rem, 59vw, 24rem);
+}
+
+.phase2-map-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+  margin: 0;
+  padding: 1rem;
+  background: rgb(14 27 42 / 87%);
+  color: #fbf8f1;
+  text-align: center;
+}
+
+.phase2-map-caption {
+  color: var(--ink);
+  font-size: 0.875rem;
+}
+
+.phase2-map-swatch {
+  display: inline-block;
+  inline-size: 0.9rem;
+  block-size: 0.25rem;
+  border-radius: 999px;
+  vertical-align: middle;
+  margin-inline-end: 0.35rem;
+}
+
+.phase2-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+}
+
+.phase2-map-legend span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.phase2-map-point {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.phase2-map-point span {
+  display: grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border: 2px solid #fbf8f1;
+  border-radius: 50%;
+  background: var(--point-color, #2f5d50);
+}

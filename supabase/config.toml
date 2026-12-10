@@ -1,0 +1,22 @@
+project_id = "beijing-go-demo"
+
+[auth]
+site_url = "https://app.example.invalid"
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[auth.email.template.confirmation]
+subject = "京游伴 · 注册验证码 / Registration code"
+content_path = "./supabase/templates/verification.html"
+
+[auth.email.template.magic_link]
+subject = "京游伴 · 登录验证码 / Sign-in code"
+content_path = "./supabase/templates/verification.html"
+
+
+[functions.delete-own-account]
+# The handler verifies the caller with Auth before any deletion.
+verify_jwt = false

@@ -1,0 +1,36 @@
+.header-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-inline-size: 0;
+}
+.booking-guide-steps {
+  display: grid;
+  gap: 0.75rem;
+  padding-inline-start: 1.5rem;
+  list-style: decimal;
+}
+.booking-guide-steps li { padding-inline-start: 0.25rem; }
+.map-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-block-size: 8rem;
+}
+.map-point {
+  display: grid;
+  place-items: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  padding: 0.125rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--paper);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+.map-point:nth-child(2n) { transform: translateY(-1rem); }
+.map-point:nth-child(3n) { transform: translateY(1rem); }

@@ -1,0 +1,18 @@
+[build]
+  command = "pnpm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  VITE_BETA_AUTH_ENABLED = "false"
+  VITE_AI_PLANNING_ENABLED = "true"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
