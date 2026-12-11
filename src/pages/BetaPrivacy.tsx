@@ -32,6 +32,10 @@ export function BetaPrivacy() {
             <p>{body}</p>
           </section>
         ))}
+        <Link className="action action-secondary" to={auth?.session ? "/feedback" : "/login"}
+          state={{ next: "/feedback" }}>
+          {locale === "zh" ? "联系项目组" : "Contact the project team"}
+        </Link>
       </div>
     </article>
   );
