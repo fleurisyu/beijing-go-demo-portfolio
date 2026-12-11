@@ -94,7 +94,7 @@ export function ExplorerScene() {
           <span className="exhibit-orbit" aria-hidden="true" />
           <figure>
             <img
-              src="/images/explorer.jpg"
+              src="/images/explorer-clean.jpg"
               alt={
                 zh
                   ? "戴地图兜帽、用放大镜探路的北京探险家"

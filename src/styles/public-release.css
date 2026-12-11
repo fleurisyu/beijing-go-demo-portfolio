@@ -178,7 +178,7 @@
   object-fit: contain;
 }
 .login-landscape {
-  background: #f6e7d9 url("/images/explorer.jpg") center 32% / cover no-repeat !important;
+  background: #f6e7d9 url("/images/explorer-clean.jpg") center 32% / cover no-repeat !important;
 }
 .app-shell .app-header {
   backdrop-filter: blur(18px);

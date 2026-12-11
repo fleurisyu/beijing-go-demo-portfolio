@@ -102,7 +102,7 @@ export function BetaSavedPlans() {
                 );
               })}
             </ul>
-          ) : <div className="journal-empty"><img src="/images/explorer.jpg" alt="" loading="lazy"/><p>{labels.savedPlansEmpty}</p><Link className="text-action" to="/ai-plan">{copy.startPlan}</Link></div>}
+          ) : <div className="journal-empty"><img src="/images/explorer-clean.jpg" alt="" loading="lazy"/><p>{labels.savedPlansEmpty}</p><Link className="text-action" to="/ai-plan">{copy.startPlan}</Link></div>}
       {!planId && rows && !failed && (page > 0 || rows.length > pageSize) && (
         <div className="booking-actions">
           <button className="action action-secondary" type="button" disabled={page === 0}
