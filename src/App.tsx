@@ -54,16 +54,16 @@ export function App() {
     return <Navigate to="/me" replace />;
   }
 
-  if (beta && active && !isPrivacy && !isLogout && path !== "/me" && !isOnboarding && !isSetPassword) {
+  if (beta && active && !isPrivacy && path !== "/feedback" && !isLogout && path !== "/me" && !isOnboarding && !isSetPassword) {
     const guideOrders = path === demoIdentities.guide.home || path.startsWith("/guide/order/");
     if (role === "visitor" && guideOrders) return <Navigate to="/me" replace />;
     if (role === "guide" && !guideOrders && path !== "/guide-requests" && path !== "/guide/messages") {
       return <Navigate to={demoIdentities.guide.home} replace />;
     }
   }
-  if (active && beta?.canReview && adminView && !["/me","/admin/guides","/logout","/privacy","/onboarding","/set-password"].includes(path)) return <Navigate to="/me" replace />;
+  if (active && beta?.canReview && adminView && !["/me","/admin/guides","/logout","/privacy","/feedback","/onboarding","/set-password"].includes(path)) return <Navigate to="/me" replace />;
   if (active && beta?.owner && !beta.visitorActive && role === "visitor" &&
-    !["/me","/admin/guides","/logout","/privacy","/onboarding","/set-password"].includes(path)) return <Navigate to="/me" replace />;
+    !["/me","/admin/guides","/logout","/privacy","/feedback","/onboarding","/set-password"].includes(path)) return <Navigate to="/me" replace />;
   if (active && role === "guide" && pathname === "/") return <Navigate to={demoIdentities.guide.home} replace />;
 
   const content = (
